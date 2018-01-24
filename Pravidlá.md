@@ -1,4 +1,4 @@
-*English/Anglicky: *
+*English/Anglicky: https://github.com/NicoFilippo/css-pd_thirical/wiki/Rules*
 
 ***V komunite 'thirical' funguje systém trestných bodov. Za istý počet trestných bodov budú konané tresty typu: zákaz byť DJ, kick, ban, mute,...***
 
