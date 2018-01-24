@@ -1,3 +1,5 @@
+*Slovak/Slovensky: https://github.com/NicoFilippo/css-pd_thirical/wiki/Pravidl%C3%A1*
+
 ***In this community, we have system of "bad points". For certain amount of them, we give out punishments such as DJ-ban, mute, kick, ban,..."***
 
 **Allowed genres:**
